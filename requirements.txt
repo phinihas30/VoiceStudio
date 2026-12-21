@@ -1,0 +1,5 @@
+# Recommended environment: Python 3.11
+# Chatterbox installs torch and torchaudio as a matched pair.
+chatterbox-tts==0.1.7
+torch
+torchaudio
