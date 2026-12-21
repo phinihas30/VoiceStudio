@@ -1,0 +1,49 @@
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+auth.token
+.huggingface/
+.cache/
+
+# Python environments and temporary files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Voice samples and generated recordings
+*.[wW][aA][vV]
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.webm
+recordings/
+outputs/
+references/
+
+# Local model weights
+models/
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
